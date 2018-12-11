@@ -1,2 +1,2 @@
 Test by Datalchemist
-[Download](https://hackerone.com/dataalchemist)
+[https://hackerone.com/dataalchemist](https://hackerone.com/dataalchemist)
